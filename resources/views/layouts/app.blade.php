@@ -1,0 +1,20 @@
+
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Clinic Appointment Management System - Home</title> 
+ 
+    <link rel="stylesheet" href="{{ asset('style.css') }}"> 
+</head> 
+<body> 
+ 
+    @yield('content') 
+ 
+    <footer> 
+        <p>&copy; 2025 Clinic Appointment Management System. All rights 
+reserved.</p> 
+    </footer> 
+    <script src="{{ asset('scripts.js') }}"></script> 
+</body> 
